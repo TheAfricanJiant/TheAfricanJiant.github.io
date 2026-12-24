@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:10:34.045Z",
+  "generated": "2026-12-24T12:19:15.546Z",
   "profile": {
     "login": "TheAfricanJiant",
     "name": "Tambu Precious",
@@ -11,60 +11,47 @@
   },
   "projects": [
     {
-      "name": "ArIa-Roomba",
-      "title": "Edge Impulse",
-      "description": "A simple Roomba robot using Arduino Uno Q,  XRP controller, encoders and IMU for localization, mapping and Planning.  Egde impulse is used for classification and dirt heatmap generation. ",
-      "url": "https://github.com/TheAfricanJiant/ArIa-Roomba",
+      "name": "MyJourneyToASLAMengineer",
+      "title": "My Journey to SLAM Engineer",
+      "description": "This repo is my Journey to becomming a slam engineer . From the Fundamental concepts to practical projects while Working At the Hardware community Buea (hwivc.org)",
+      "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer",
       "homepage": null,
-      "language": "Python",
+      "language": "MATLAB",
       "topics": [],
       "stars": 0,
-      "forks": 0,
-      "updated": "2026-10-03T18:49:31Z",
-      "created": "2026-05-03T23:02:20Z",
-      "image": "https://raw.githubusercontent.com/TheAfricanJiant/ArIa-Roomba/main/cataria.png",
+      "forks": 1,
+      "updated": "2026-12-24T07:11:12Z",
+      "created": "2026-05-20T06:57:20Z",
+      "image": "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/roadmap.png",
       "images": [
-        "https://raw.githubusercontent.com/TheAfricanJiant/ArIa-Roomba/main/cataria.png",
-        "https://raw.githubusercontent.com/TheAfricanJiant/ArIa-Roomba/main/telegram.jpg",
-        "https://raw.githubusercontent.com/TheAfricanJiant/ArIa-Roomba/main/OBJ.png",
-        "https://raw.githubusercontent.com/TheAfricanJiant/ArIa-Roomba/main/explosion-ezgif.gif",
-        "https://raw.githubusercontent.com/TheAfricanJiant/ArIa-Roomba/main/heading.png",
-        "https://raw.githubusercontent.com/TheAfricanJiant/ArIa-Roomba/main/Nav-dashboard.png"
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/roadmap.png",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/4_project/images/square.gif",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/2_solutions/q1_why_the_extra_1.png",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/2_solutions/q2_inverse.png",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/2_solutions/q3_order_matters.png",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/2_solutions/q4_exercise_3b.png"
       ],
-      "og": "https://opengraph.githubassets.com/1/TheAfricanJiant/ArIa-Roomba",
-      "readme": "Records labelled vacuum audio clips from a **Seeed ReSpeaker Lite** (ESP32-S3) and saves them as `.wav` files ready for upload to **Edge Impulse**.\n\nThis demo showcases ARIA's core capabilities running live on the Arduino UNO Q:",
-      "highlights": [
-        "socat PTY,raw,echo=0,link=./xrp-serial TCP:localhost:8888",
-        "!ARIA",
-        "Seeed ReSpeaker Lite (XMOS + ESP32-S3)",
-        "USB cable to PC",
-        "Vacuum cleaner under test",
-        "📐 Encoders & IMU — real-time wheel odometry and inertial measurement feeding the EKF pose estimator"
-      ],
+      "og": "https://opengraph.githubassets.com/1/TheAfricanJiant/MyJourneyToASLAMengineer",
+      "readme": "From Kalman filters to my own SLAM system on ROS 2.\n\nOpen a step and tick its list from top to bottom. 👉 now, ⬜ to do, ✅ done. A step goes on GitHub when it is done.",
+      "highlights": [],
       "sections": [
         {
-          "title": "ARIA — Step Four: Integrated Robot Platform 🤖",
-          "path": "ARIA-step-four/README.md",
-          "blurb": "ARIA Step Four is the integration of three prior projects into one cohesive app:",
-          "url": "https://github.com/TheAfricanJiant/ArIa-Roomba/blob/main/ARIA-step-four/README.md"
+          "title": "01 · Homogeneous coordinates",
+          "path": "01_homogeneous_coordinates/README.md",
+          "blurb": "Write any robot pose as a matrix, and move between frames by multiplying.",
+          "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/01_homogeneous_coordinates/README.md"
         },
         {
-          "title": "Telegram Bot",
-          "path": "telegram-bot-step-three/README.md",
-          "blurb": "The **Telegram Bot** example demonstrates how to create an interactive bot that responds to commands, analyzes text sentiment, and detects objects in images sent via Telegram.",
-          "url": "https://github.com/TheAfricanJiant/ArIa-Roomba/blob/main/telegram-bot-step-three/README.md"
+          "title": "Hardware projects",
+          "path": "hardware/README.md",
+          "blurb": "Physical robots and sensors where the algorithms from this repo get used for real. Each project gets its own folder here (or its own repo, linked below) with: the hardware...",
+          "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/hardware/README.md"
         },
         {
-          "title": "Linux Blink with UI (JavaScript)",
-          "path": "UnoQXRPEKF-step-two/README.md",
-          "blurb": "The **Linux Blink** example shows a simple Linux application that changes the LED state on the board. It showcases basic event handling and UI updates through a web-based...",
-          "url": "https://github.com/TheAfricanJiant/ArIa-Roomba/blob/main/UnoQXRPEKF-step-two/README.md"
-        },
-        {
-          "title": "Linux Blink with UI (JavaScript)",
-          "path": "UnoQXRPmotor-step-one/README.md",
-          "blurb": "The **Linux Blink** example shows a simple Linux application that changes the LED state on the board. It showcases basic event handling and UI updates through a web-based...",
-          "url": "https://github.com/TheAfricanJiant/ArIa-Roomba/blob/main/UnoQXRPmotor-step-one/README.md"
+          "title": "Build: Where is my robot?",
+          "path": "01_homogeneous_coordinates/4_project/README.md",
+          "blurb": null,
+          "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/01_homogeneous_coordinates/4_project/README.md"
         }
       ],
       "featured": false,
