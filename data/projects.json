@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:04:37.696Z",
+  "generated": "2026-12-26T11:36:17.389Z",
   "profile": {
     "login": "TheAfricanJiant",
     "name": "Tambu Precious",
@@ -20,16 +20,16 @@
       "topics": [],
       "stars": 0,
       "forks": 1,
-      "updated": "2026-12-24T07:11:12Z",
+      "updated": "2026-12-26T10:04:24Z",
       "created": "2026-05-20T06:57:20Z",
       "image": "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/roadmap.png",
       "images": [
         "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/roadmap.png",
         "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/4_project/images/square.gif",
-        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/2_solutions/q1_why_the_extra_1.png",
-        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/2_solutions/q2_inverse.png",
-        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/2_solutions/q3_order_matters.png",
-        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/2_solutions/q4_exercise_3b.png"
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/4_project/images/corridor.gif",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/3_code/assets/1_state_estimation_basics1.png",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/3_code/assets/1_state_estimation_basics2.png",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/3_code/assets/2_motion_model_prediction_step1.png"
       ],
       "og": "https://opengraph.githubassets.com/1/TheAfricanJiant/MyJourneyToASLAMengineer",
       "readme": "From Kalman filters to my own SLAM system on ROS 2.\n\nOpen a step and tick its list from top to bottom. 👉 now, ⬜ to do, ✅ done. A step goes on GitHub when it is done.",
@@ -42,6 +42,12 @@
           "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/01_homogeneous_coordinates/README.md"
         },
         {
+          "title": "02 · Bayes filter",
+          "path": "02_bayes_filter/README.md",
+          "blurb": "Understand predict and correct: the idea behind every filter in this course.",
+          "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/02_bayes_filter/README.md"
+        },
+        {
           "title": "Hardware projects",
           "path": "hardware/README.md",
           "blurb": "Physical robots and sensors where the algorithms from this repo get used for real. Each project gets its own folder here (or its own repo, linked below) with: the hardware...",
@@ -52,6 +58,18 @@
           "path": "01_homogeneous_coordinates/4_project/README.md",
           "blurb": null,
           "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/01_homogeneous_coordinates/4_project/README.md"
+        },
+        {
+          "title": "3 Code",
+          "path": "02_bayes_filter/3_code/README.md",
+          "blurb": "My first pass through lecture 3 of the course (Bayes filter, odometry motion model, beam-endpoint sensor model), written with an \"implementation first, skip the math\" mindset....",
+          "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/02_bayes_filter/3_code/README.md"
+        },
+        {
+          "title": "Build: Which door is this?",
+          "path": "02_bayes_filter/4_project/README.md",
+          "blurb": null,
+          "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/02_bayes_filter/4_project/README.md"
         }
       ],
       "featured": false,
