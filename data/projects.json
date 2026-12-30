@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T13:26:56.868Z",
+  "generated": "2026-12-30T12:44:10.954Z",
   "profile": {
     "login": "TheAfricanJiant",
     "name": "Tambu Precious",
@@ -20,16 +20,16 @@
       "topics": [],
       "stars": 0,
       "forks": 1,
-      "updated": "2026-12-26T11:52:58Z",
+      "updated": "2026-12-29T16:45:48Z",
       "created": "2026-05-20T06:57:20Z",
       "image": "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/roadmap.png",
       "images": [
         "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/roadmap.png",
         "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/01_homogeneous_coordinates/4_project/images/square.gif",
         "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/4_project/images/corridor.gif",
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/03_kalman_filter_ekf/4_project/images/pillars.gif",
         "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/3_code/assets/1_state_estimation_basics1.png",
-        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/3_code/assets/1_state_estimation_basics2.png",
-        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/3_code/assets/2_motion_model_prediction_step1.png"
+        "https://raw.githubusercontent.com/TheAfricanJiant/MyJourneyToASLAMengineer/main/02_bayes_filter/3_code/assets/1_state_estimation_basics2.png"
       ],
       "og": "https://opengraph.githubassets.com/1/TheAfricanJiant/MyJourneyToASLAMengineer",
       "readme": "From Kalman filters to my own SLAM system on ROS 2.\n\nOpen a step and tick its list from top to bottom. 👉 now, ⬜ to do, ✅ done. A step goes on GitHub when it is done.",
@@ -46,6 +46,12 @@
           "path": "02_bayes_filter/README.md",
           "blurb": "Understand predict and correct: the idea behind every filter in this course.",
           "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/02_bayes_filter/README.md"
+        },
+        {
+          "title": "03 · Kalman filter & EKF",
+          "path": "03_kalman_filter_ekf/README.md",
+          "blurb": "Gaussians in code, a plain Kalman filter, then the EKF on Gazebo data.",
+          "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/03_kalman_filter_ekf/README.md"
         },
         {
           "title": "Hardware projects",
@@ -70,6 +76,12 @@
           "path": "02_bayes_filter/4_project/README.md",
           "blurb": null,
           "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/02_bayes_filter/4_project/README.md"
+        },
+        {
+          "title": "Build: Find the robot with an EKF",
+          "path": "03_kalman_filter_ekf/4_project/README.md",
+          "blurb": null,
+          "url": "https://github.com/TheAfricanJiant/MyJourneyToASLAMengineer/blob/main/03_kalman_filter_ekf/4_project/README.md"
         }
       ],
       "featured": false,
